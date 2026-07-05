@@ -405,7 +405,7 @@ Thank you.`;
         // Example format:
         // const whatsappNumber = "9063869949";
 
-        const whatsappNumber = "+918919967342";
+        const whatsappNumber = "918919967342";
 
 
         if (whatsappNumber === "") {
