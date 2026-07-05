@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Srimanikanta Paper Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">S</span>
+
+                <div class="logo-text">
+                    <h2>Srimanikanta</h2>
+                    <span>Paper Products</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-button" id="cartButton">
+                Cart
+                <span id="cartCount">0</span>
+            </button>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- PRODUCTS HERO -->
+    <section class="products-page-hero">
+
+        <span>OUR COLLECTION</span>
+
+        <h1>Explore Our Products</h1>
+
+        <p>
+            Quality paper products for homes, shops,
+            events and businesses.
+        </p>
+
+    </section>
+
+
+    <!-- SHOP SECTION -->
+    <section class="shop-section">
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-filter="all">
+                All Products
+            </button>
+
+            <button class="filter-btn" data-filter="plates">
+                Plates
+            </button>
+
+            <button class="filter-btn" data-filter="cups">
+                Cups
+            </button>
+
+            <button class="filter-btn" data-filter="rolls">
+                Table Rolls
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+        <div class="shop-product-grid">
+
+
+            <!-- PRODUCT 1: PAPER CUPS -->
+            <div class="shop-product-card" data-category="cups">
+
+                <div class="shop-product-image">
+                    <img
+                        src="images/paper-cups.jpg"
+                        alt="Paper Cups">
+                </div>
+
+                <div class="shop-product-info">
+
+                    <small>CUPS</small>
+
+                    <h3>Paper Cups</h3>
+
+                    <p>
+                        Pack contains 30 paper cups. Suitable for tea,
+                        coffee and other beverages.
+                    </p>
+
+                    <div class="product-price">
+                        ₹30
+                        <span>/ pack of 30 pieces</span>
+                    </div>
+
+                    <div class="product-actions">
+
+                        <div class="quantity-control">
+                            <button class="minus-btn">−</button>
+                            <span class="quantity">1</span>
+                            <button class="plus-btn">+</button>
+                        </div>
+
+                        <button
+                            class="add-cart-btn"
+                            data-name="Paper Cups - Pack of 30"
+                            data-price="30">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2: PAPER PLATES -->
+            <div class="shop-product-card" data-category="plates">
+
+                <div class="shop-product-image">
+                    <img
+                        src="images/paper-plates.jpg"
+                        alt="Paper Plates">
+                </div>
+
+                <div class="shop-product-info">
+
+                    <small>PLATES</small>
+
+                    <h3>Paper Plates</h3>
+
+                    <p>
+                        Pack contains 20 paper plates. Suitable for meals,
+                        events and everyday use.
+                    </p>
+
+                    <div class="product-price">
+                        ₹70
+                        <span>/ pack of 20 pieces</span>
+                    </div>
+
+                    <div class="product-actions">
+
+                        <div class="quantity-control">
+                            <button class="minus-btn">−</button>
+                            <span class="quantity">1</span>
+                            <button class="plus-btn">+</button>
+                        </div>
+
+                        <button
+                            class="add-cart-btn"
+                            data-name="Paper Plates - Pack of 20"
+                            data-price="70">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3: TIFFIN PLATES -->
+            <div class="shop-product-card" data-category="plates">
+
+                <div class="shop-product-image">
+                    <img
+                        src="images/tiffin-plates.jpg"
+                        alt="Tiffin Plates">
+                </div>
+
+                <div class="shop-product-info">
+
+                    <small>PLATES</small>
+
+                    <h3>Tiffin Plates</h3>
+
+                    <p>
+                        Pack contains 10 tiffin plates. Suitable for snacks,
+                        breakfast and light meals.
+                    </p>
+
+                    <div class="product-price">
+                        ₹20
+                        <span>/ pack of 10 pieces</span>
+                    </div>
+
+                    <div class="product-actions">
+
+                        <div class="quantity-control">
+                            <button class="minus-btn">−</button>
+                            <span class="quantity">1</span>
+                            <button class="plus-btn">+</button>
+                        </div>
+
+                        <button
+                            class="add-cart-btn"
+                            data-name="Tiffin Plates - Pack of 10"
+                            data-price="20">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 4: TABLE ROLLS -->
+            <div class="shop-product-card" data-category="rolls">
+
+                <div class="shop-product-image">
+                    <img
+                        src="images/table-rolls.jpg"
+                        alt="Table Rolls">
+                </div>
+
+                <div class="shop-product-info">
+
+                    <small>TABLE ROLLS</small>
+
+                    <h3>Table Rolls</h3>
+
+                    <p>
+                        One table roll per pack. Convenient for events,
+                        functions and food service use.
+                    </p>
+
+                    <div class="product-price">
+                        ₹50
+                        <span>/ 1 roll</span>
+                    </div>
+
+                    <div class="product-actions">
+
+                        <div class="quantity-control">
+                            <button class="minus-btn">−</button>
+                            <span class="quantity">1</span>
+                            <button class="plus-btn">+</button>
+                        </div>
+
+                        <button
+                            class="add-cart-btn"
+                            data-name="Table Roll"
+                            data-price="50">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+
+            <div>
+                <small>YOUR ORDER</small>
+                <h2>Shopping Cart</h2>
+            </div>
+
+            <button id="closeCart">✕</button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems">
+
+            <div class="empty-cart">
+                <span>◯</span>
+                <h3>Your cart is empty</h3>
+                <p>Add some products to start your order.</p>
+            </div>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkoutBtn">
+                Order on WhatsApp
+            </button>
+
+            <small>
+                Final price and availability will be confirmed
+                before completing the order.
+            </small>
+
+        </div>
+
+    </aside>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div>
+            <h2>Srimanikanta</h2>
+            <p>Paper Products</p>
+        </div>
+
+        <p>
+            © 2026 Srimanikanta Paper Products.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
